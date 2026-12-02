@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mp_main" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="mp_accent" x1="26" y1="22" x2="48" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="#06070B"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1020" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M14 48V18.5C14 16.5 16.3 15.4 17.9 16.7L32 28.2L46.1 16.7C47.7 15.4 50 16.5 50 18.5V48" stroke="url(#mp_main)" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.5 34.2C27.5 32.8 29 31.9 30.2 32.6L40.6 38.6C41.8 39.3 41.8 41 40.6 41.7L30.2 47.7C29 48.4 27.5 47.5 27.5 46.1V34.2Z" fill="url(#mp_accent)"/>
+</svg>
